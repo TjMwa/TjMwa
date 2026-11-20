@@ -1,12 +1,13 @@
 
 ### About
 
-My name is Tyson Mwangi and I build functional web apps end-to-end — backend logic, frontend interfaces, and the product design that ties them together. My work centers on **AI automation**, **low-code solutions**, and **product innovation**.
+I'm Tyson Mwangi, a Product Designer and Developer. I enjoy taking products from concept to launch, designing intuitive user experiences and building the technology that powers them. I'm particularly interested in AI automation, low-code development, and solving real business problems through great products.
 
-- 🔭 Currently building across several entrepreneurial and client projects.
-- 🌱 Currently Building using **React** and **Node** in ongoing projects. I am well-versed in **Flask** with growing interest in **Django**.
-- 💞️ Open to collaborating on functional web apps and websites.
-- 🎓 Certified in Product Design & Python Web Development.
+🔭 Building products that combine thoughtful design with practical technology.
+💻 Developing with React, Node.js, and Flask, while expanding my expertise in Django.
+🤖 Particularly interested in AI automation, low-code solutions, and product innovation.
+🤝 Open to collaborating on web applications, SaaS products, and digital experiences.
+🎓 Certified in Product Design and Python Web Development.
 
 ---
 
