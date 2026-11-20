@@ -62,8 +62,8 @@ I'm Tyson Mwangi, a Product Designer and Developer. I enjoy taking products from
 
 | Project | Description |
 |---|---|
-| **GoalsV3** | ADHD-adapted personal productivity PWA |
-| **BeautyDial** | Beauty booking platform with M-Pesa integration |
+| **GoalsOS** | ADHD-adapted personal productivity PWA |
+| **BeautyDial** | Beauty booking platform  |
 | **OmniDrive** | Vehicle services ecosystem |
 | **AI Automation Service** | Productized n8n/Ollama automation for Nairobi SMEs |
 | **Agricultural Land Mapping** | UAV multispectral soil analysis platform for smallholder farmers in Kenya's Central Highlands |
