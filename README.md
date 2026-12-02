@@ -1,6 +1,5 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0b0b0f,100:b8860b&text=Tyson%20Mwangi&fontColor=ffffff&fontSize=56&desc=Product%20Design%20%E2%80%A2%20Flask%20%E2%80%A2%20AI%20Automation&descSize=20&fontAlignY=40&descAlignY=62" width="100%" alt="Tyson Mwangi, product designer and developer" />
-### About
 
 I'm Tyson Mwangi, a Product Designer and Developer. I enjoy taking products from concept to launch, designing intuitive user experiences and building the technology that powers them. I'm particularly interested in AI automation, low-code development, and solving real business problems through great products.
 
